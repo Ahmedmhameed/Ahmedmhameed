@@ -155,9 +155,9 @@ class AhmedKh
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmedmhameed&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmedmhameed&layout=compact&theme=github_dark&hide_border=true"/>
 
 </div>
 
@@ -167,7 +167,7 @@ class AhmedKh
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Ahmedmhameed&theme=github-dark&hide_border=true"/>
 
 </div>
 
@@ -177,7 +177,7 @@ class AhmedKh
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-dark&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmedmhameed&theme=github-dark&hide_border=true"/>
 
 </div>
 
@@ -187,7 +187,7 @@ class AhmedKh
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&no-frame=true&row=2&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Ahmedmhameed&theme=algolia&no-frame=true&row=2&column=4"/>
 
 </div>
 
@@ -231,13 +231,13 @@ class AhmedKh
 
 <p align="left">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/Ahmedmhameed">
 GitHub
 </a>
 
 •
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/ahmed-alkhateeb-frontend">
 LinkedIn
 </a>
 
@@ -249,7 +249,7 @@ Portfolio
 
 •
 
-<a href="mailto:you@example.com">
+<a href="mailto:ahkhateeb02@gmail.com">
 Email
 </a>
 
